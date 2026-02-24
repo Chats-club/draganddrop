@@ -1,0 +1,22 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+ol li{
+    background-color: rgb(202, 202, 230);
+    border: 1px solid chartreuse;
+   
+}
+li::before {
+  content: "✔ ";
+  color: green;
+}
+
+ol{
+    display: inline-block;
+   
+}
+.dragging {
+  opacity: 0.5;
+}
